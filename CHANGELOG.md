@@ -2,6 +2,12 @@
 
 Welcome to **MiaoDong LiveSub** (秒懂) by Dark_GaGaGa 🦆! Here is what is new in each update, written in plain English.
 
+## Version 0.7.2 — December 31, 2026
+
+### Bookmarklet & Pop-Out Overlay Fixes
+- **Automatic Pop-Out & Always-on-Top Pin for Strict-Security Sites:** Sites with strict browser security policies now automatically trigger a standalone pop-out subtitle window (or show a clear one-click pop-out banner if popups are blocked), and browser pop-out overlays now include a **`📌`** button to pin them as an Always-on-Top floating window.
+- **Auto-Select Browser Tab Audio in Pop-Outs:** Pop-out and bookmarklet overlays now automatically pick your captured browser tab (matching the active page title when available) instead of defaulting to desktop audio, and each captured tab in **Browser Tab Capture** includes a direct **Overlay** button.
+
 ## Version 0.7.1 — December 31, 2026
 
 ### No-Extension Mode, Translation Stability & New Official Release Home
